@@ -396,7 +396,7 @@ function BankCard({ bank, onEdit, onDelete }: BankCardProps) {
                     <FileQuestion className="h-3.5 w-3.5" />
                     <span>{bank.question_count} ta savol</span>
                 </div>
-                <Link href={`/dashboard/user/questions/${bank.question_type}/${bank._id}`}>
+                <Link href={`/dashboard/admin/questions/${bank.question_type}/${bank._id}`}>
                     <Button variant="ghost" size="sm" className="h-7 gap-1 text-xs px-2 text-muted-foreground hover:text-foreground">
                         Ochish <ChevronRight className="h-3 w-3" />
                     </Button>

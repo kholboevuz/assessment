@@ -30,10 +30,12 @@ import {
     Clock, CalendarRange, Users, BookOpenCheck,
     BrainCircuit, ListChecks, Check, AlertCircle,
     ChevronRight as ArrowRight,
+    Eye,
 } from "lucide-react"
 import { toast } from "sonner"
 import { cn } from "@/lib/utils"
 import axiosClient from "@/http/axios"
+import Link from "next/link"
 
 
 // ── Types ─────────────────────────────────────────────────────────────────────
@@ -873,6 +875,15 @@ export default function TestAssignmentsPage() {
                                         >
                                             <Trash2 className="h-3.5 w-3.5" />
                                         </Button>
+                                        <Link href={`/dashboard/admin/test-assignments/${a._id}`} rel="noopener noreferrer">
+                                            <Button
+                                                variant="ghost" size="icon"
+                                                className="h-8 w-8 ml-auto opacity-0 group-hover/row:opacity-100 transition-opacity"
+
+                                            >
+                                                <Eye className="h-3.5 w-3.5" />
+                                            </Button>
+                                        </Link>
                                     </TableCell>
                                 </TableRow>
                             ))
